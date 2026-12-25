@@ -1,4 +1,4 @@
-<img src="./header.svg" width="100%" alt="Maryam Inam, spelled out in a GitHub contribution graph">
+
  
 ## Checking whether you're human...
  
